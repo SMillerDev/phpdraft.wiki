@@ -18,5 +18,6 @@ That's pretty cool but you know what's even cooler? Selecting anything in your D
 Yup, we allow that. Just use comma seperated hosts in your file. They'll be added to the HOST parameter you probably already had defined for optimal compatibility.
 
 ```apib
+HOST:https://google.com
 ALT_HOST:https://dev.google.com,https://acc.google.com
 ```
