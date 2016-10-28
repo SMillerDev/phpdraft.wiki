@@ -2,6 +2,6 @@ Welcome to the phpdraft wiki!
 
 Some thing you might want to know about:
 
-* Templates
-* CLI
+* [Templates](Templates)
+* [CLI](CLI)
 * API Blueprint extensions
