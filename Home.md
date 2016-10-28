@@ -4,4 +4,4 @@ Some thing you might want to know about:
 
 * [Templates](Templates)
 * [CLI](CLI)
-* API Blueprint extensions
+* [Extensions](API Blueprint extensions)
