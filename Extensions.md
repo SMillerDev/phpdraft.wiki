@@ -24,4 +24,5 @@ ALT_HOST:https://dev.google.com,https://acc.google.com
 
 ## Extra info
 If you want to show the user more info, add more metadata like the stuff above. Anything you add there will be shown in an "Extra info" dialog you'll find in the bottom-left corner.
+
 _disclaimer: You can't use `'HOST'`, `'TITLE'`, `'ALT_HOST'`, `'FORMAT'` or `'DESC'` those are mine and mine alone._
