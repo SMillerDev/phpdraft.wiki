@@ -8,7 +8,7 @@ This one is the only one that's actually required. What good is a parser without
 
 `-t      Specifies the template to use.`
 
-You can read more about this on the [template page](Template)
+You can read more about this on the [template page](Templates)
 
 `-s      Sort displayed values`
 
