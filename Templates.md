@@ -16,8 +16,10 @@ Since user templates have priority you can even call your theme default (saves y
 
 ### tl;dr
 
+```
 <apibpath>
   /index.apib
   /templates/<templatename>/<templatename>.phtml
   /templates/<templatename>/<templatename>.css
   /templates/<templatename>/<templatename>.js
+```
