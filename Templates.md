@@ -3,10 +3,10 @@ Templates are "simple" php infused HTML files. Well, they're simple if you know 
 
 The current setup of templates allows you to take any name you want for a template. As long as there's a .phtml, .css and .js file that php-drafter can find in your include path or apib path that carries the same name.
 You have several structure options for this:
-* /templates/<templatename>/<templatename>.<filename>
-* /templates/<templatename>.<filename>
-* /<templatename>/<templatename>.<filename>
-* /<templatename>.<filename>
+* `/templates/<templatename>/<templatename>.<filename>`
+* `/templates/<templatename>.<filename>`
+* `/<templatename>/<templatename>.<filename>`
+* `/<templatename>.<filename>`
 * File is in main repo
 
 
