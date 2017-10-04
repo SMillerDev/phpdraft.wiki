@@ -23,3 +23,6 @@ Since user templates have priority you can even call your theme default (saves y
   /templates/<templatename>/<templatename>.css
   /templates/<templatename>/<templatename>.js
 ```
+
+## Material Design
+PHPDraft also has a material design theme which you can use the `-t material` flag for. This theme has customisable colours. Those colours can be found here: [https://getmdl.io/customize/index.html](https://getmdl.io/customize/index.html). You can pass them to the parser using environment variables, for example `COLOR_PRIMARY=grey; COLOR_SECONDARY=orange`.
