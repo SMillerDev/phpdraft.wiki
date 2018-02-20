@@ -26,3 +26,10 @@ _Takes one of the following options:_
 `-j      Specifies a JS file to include (value is put in a script element without checking).`
 
 `-h      Displays this text.`
+
+
+__The following environment variables can be set to change the way the application behaves__
+
+`PHPDRAFT_THIRD_PARTY`: If the application is allowed to use external URLs to attempt requests for example.
+`COLOR_PRIMARY`: The primary color for the material theme.
+`COLOR_SECONDARY`: The secondary color for the material theme.
