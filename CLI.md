@@ -6,6 +6,10 @@ __The following options can be used:__
 
 This one is the only one that's actually required. What good is a parser without stuff to parse right?
 
+`-o      Always use the online mode.`
+
+Use an only version of drafter instead of a locally installed one.
+
 `-t      Specifies the template to use.`
 
 You can read more about this on the [template page](Templates)
