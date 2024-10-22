@@ -15,11 +15,18 @@ _Thanks to [aglio](https://github.com/danielgtaylor/aglio) for the idea._
 ## HOSTS
 Apiary allows you to set a HOST keyword in your metadata, this allows them to generate requests for you.
 That's pretty cool but you know what's even cooler? Selecting anything in your DTAP stack from a dropdown....
-Yup, we allow that. Just use comma seperated hosts in your file. They'll be added to the HOST parameter you probably already had defined for optimal compatibility.
+Yup, we allow that. Just use comma separated hosts in your file. They'll be added to the HOST parameter you probably already had defined for optimal compatibility.
 
 ```apib
 HOST:https://google.com
 ALT_HOST:https://dev.google.com,https://acc.google.com
+```
+
+## OpenAPI API Key configuration
+If you want to render OpenAPI with a security configuration, you can define how the API key looks in a header using the following extension fields:
+```apib
+API_KEY_HEADER: X-API-Key # The API Key header name
+API_KEY_LOCK_ALL: false   # Should the API Key lock all APIs?
 ```
 
 ## Extra info
